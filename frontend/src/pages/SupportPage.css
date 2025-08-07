@@ -1,0 +1,39 @@
+.support-page {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.network-panel {
+  margin-top: 20px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.panel-header {
+  display: flex;
+  background-color: #f5f5f5;
+  padding: 10px 15px;
+  font-weight: bold;
+  border-bottom: 1px solid #ddd;
+}
+
+.network-row {
+  display: flex;
+  padding: 10px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.network-row:last-child {
+  border-bottom: none;
+}
+
+.network-column {
+  flex: 1;
+  min-width: 200px;
+}
+
+.description-column {
+  flex: 3;
+}
